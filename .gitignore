@@ -1,0 +1,35 @@
+# Python Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+share/
+include/
+
+# Python compiled files
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Datasets (large files ignored, download link in docs/Dataset_link.txt)
+dataset/
+
+# Model outputs, checkpoints, predictions and plots (re-generatable)
+outputs/
+
+# IDE and OS configurations
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Developer study guides & project explanations
+INTERVIEW_GUIDE.md
+PROJECT_EXPLANATION.md
+
+# Logs
+*.log
